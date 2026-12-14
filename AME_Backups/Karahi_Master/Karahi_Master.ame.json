@@ -1,0 +1,26 @@
+{
+  "tool": "Application Manager Extreme",
+  "app": "\"Karahi Master\"",
+  "package": "uk.co.karahimasterstoke",
+  "versionName": "12.1",
+  "versionCode": 50150,
+  "fileName": "Karahi_Master_12.1.apks",
+  "ext": "apks",
+  "size": 44604396,
+  "sha256": "bbb09d9b45fae9dd2404a47f81f52dd338e46b5792c7646721d3ed54cc62e016",
+  "parts": [
+    {
+      "name": "Karahi_Master.ame_1",
+      "size": 20971520
+    },
+    {
+      "name": "Karahi_Master.ame_2",
+      "size": 20971520
+    },
+    {
+      "name": "Karahi_Master.ame_3",
+      "size": 2661356
+    }
+  ],
+  "created": 1797261684569
+}
