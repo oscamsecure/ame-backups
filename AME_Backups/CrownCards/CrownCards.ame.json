@@ -1,0 +1,50 @@
+{
+  "tool": "Application Manager Extreme",
+  "app": "CrownCards",
+  "package": "com.crowncards.app",
+  "versionName": "1.5.8",
+  "versionCode": 49,
+  "fileName": "CrownCards_1.5.8.apks",
+  "ext": "apks",
+  "size": 173591560,
+  "sha256": "9742ddd1f97e5ea0e93ac9097856ea3d613262d2af705e351db598142cc6c48c",
+  "parts": [
+    {
+      "name": "CrownCards.ame_1",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_2",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_3",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_4",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_5",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_6",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_7",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_8",
+      "size": 20971520
+    },
+    {
+      "name": "CrownCards.ame_9",
+      "size": 5819400
+    }
+  ],
+  "created": 1797259104155
+}
